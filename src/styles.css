@@ -1,0 +1,22 @@
+/* global styles to this file, and also import other style files */
+
+.body {
+    /* the default is  #ff3853 for the red back grounds. */
+    /* background: rgb(255, 255, 255); */
+    /* background: rgb(74, 166, 252);*/
+    padding-right: 0px !important;
+    min-width: 400px;
+}
+
+.innerContent {
+    /* background-color: rgb(246, 246, 246); */
+    min-height: 50vh;
+}
+
+.errorStyle {
+    border: 1px solid #ff3853;
+    box-shadow: 0 0 10px#ff3853;
+}
+
+
+/*//////////////////////////////////////*/
