@@ -1,0 +1,363 @@
+<!-- navbar -->
+<header>
+    <mdb-navbar SideClass="navbar navbar-expand-lg navbar-dark unique-color-dark" [containerInside]="true">
+        <links>
+            <ul class="navbar-nav mr-auto">
+                <li class="nav-item waves-light" mdbWavesEffect routerLink="home" routerLinkActive="active current">
+                    <a class="nav-link">
+                        <strong translate>home.nav_home</strong>
+                    </a>
+                </li>
+                <li class="nav-item waves-light" mdbWavesEffect routerLink="about" routerLinkActive="active current">
+                    <a class="nav-link">
+                        <strong translate>home.nav_about</strong>
+                    </a>
+                </li>
+            </ul>
+
+            <p></p>
+            <ul class="navbar-nav nav-flex-icons px-2">
+                <li class=" nav-item waves-light view overlay" mdbWavesEffect>
+                    <a class="nav-link p-0">
+                        <i class="">
+              <img class="img {{enBgColor}}" src="assets/img/english.JPG"
+                style="width: 50px; height: 27px; padding-bottom: 5px;">
+              <div class="mask flex-center rgba-black-strong" (click)="changeLanguageTo('en')">
+                <p class="white-text">English</p>
+              </div>
+            </i></a>
+                </li>
+            </ul>
+            <p></p>
+
+            <ul class="navbar-nav nav-flex-icons px-2">
+                <li class=" nav-item waves-light view overlay" mdbWavesEffect>
+                    <a class="nav-link p-0">
+                        <i class="">
+              <img class="img {{orBgColor}}" src="assets/img/oromiffa.JPG"
+                style="width: 50px; height: 30px; padding-bottom: 5px;">
+              <div class="mask flex-center rgba-black-strong" (click)="changeLanguageTo('or')">
+                <p class="white-text">Oromo</p>
+              </div>
+            </i></a>
+                </li>
+            </ul>
+            <p></p>
+
+            <ul class="navbar-nav nav-flex-icons px-2">
+                <li class=" nav-item waves-light view overlay" mdbWavesEffect>
+                    <a class="nav-link p-0">
+                        <i class="">
+              <img class="img {{noBgColor}}" src="assets/img/norsk.JPG"
+                style="width: 50px; height: 27px; padding-bottom: 5px;">
+              <div class="mask flex-center rgba-black-strong" (click)="changeLanguageTo('no')">
+                <p class="white-text">Norsk</p>
+              </div>
+            </i></a>
+                </li>
+            </ul>
+            <p></p>
+
+            <ul class="navbar-nav nav-flex-icons">
+                <li class=" nav-item waves-light" *ngIf="showNews" mdbWavesEffect routerLink="articleedit" routerLinkActive="active current">
+                    <a class="nav-link"><i class="fa fa-plus text-warning"></i><span [translate]="'home.nav_add_news'"></span>
+          </a>
+                    <!-- admin only-->
+                </li>
+                <li class="nav-item waves-light" [hidden]="hideLogInButton" mdbWavesEffect data-toggle="modal" data-target="#loginModal">
+                    <a class="nav-link text-danger"><i class="fa fa-sign-in"></i><strong
+              [translate]="'home.nav_login'"></strong></a>
+                </li>
+                <li class="nav-item waves-light" [hidden]="hideLogOutButton" mdbWavesEffect (click)="logOut()">
+                    <a class="nav-link text-success"><i class="fa fa-sign-out text-danger"></i><strong class="text-success"
+              [translate]="'home.nav_log_out'"></strong></a>
+                </li>
+            </ul>
+        </links>
+    </mdb-navbar>
+</header>
+<!-- /navbar -->
+<!--logo-->
+<div class="container-bk">
+    <div style=" width: 100%; background-color: rgb(205, 255, 205);">
+        <div class="logoImageDiv">
+            <!-- <p style="float: right; font-weight: 400; color:aliceblue; margin-right: 5px;">Ijaarsa Hawaasa Oromo Trondheim
+        (WHOT)<br>
+        Tlf Nr: +47 468 84 894 <br>
+        Org Nr: 985447209</p> -->
+            <img class="logoImg" src="assets/img/whotLogo.svg" style="height: 20%; width: 20%; margin-left: 13%;">
+        </div>
+    </div>
+</div>
+<!--/logo-->
+
+<!--////////////router outlet///////////////////-->
+<router-outlet></router-outlet>
+<!--////////////router outlet///////////////////-->
+
+<!--LOGIN modal -->
+<div class="modal fade" id="loginModal" tabindex="-1" role="dialog" aria-labelledby="signInModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header stylish-color-dark">
+                <h5 class="modal-title text-light" id="loginModalTitle" [translate]="'home.modal_title_login'"></h5>
+                <button type="button" class="close text-light bg-danger " data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+            </div>
+            <form [formGroup]="loginForm" (ngSubmit)="logIn(loginForm.value)">
+                <div class="card-body pb-0 mx-1">
+
+                    <div class="md-form input-group mb-3">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text md-addon" id="loginUserNameid" [translate]="'home.modal_login_user_name'"></span>
+                        </div>
+                        <input type="text" id="loginEmailId" class="form-control" aria-describedby="inputGroupMaterial-sizing-default" name="loginUsername" formControlName="loginEmail">
+                    </div>
+
+                    <div class="md-form input-group mb-3">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text md-addon" id="loginUserNameid" [translate]="'home.modal_login_pass'"></span>
+                        </div>
+                        <input type="password" id="loginPasswordId" class="form-control" aria-describedby="inputGroupMaterial-sizing-default" name="loginpassword" formControlName="loginPassword">
+                    </div>
+
+                    <div class="text-right mx-0" hidden="true">
+                        <!--///// implement later? maybe.-->
+                        <p class="login-font-small grey-text">Did you forgot your password?:
+                            <a class="blue-text "> Retrieve password</a>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer card-body mx-1 ">
+                    <button class="btn btn-danger btn-block btn-rounded" type="submit" value="Submit Form" [disabled]="!loginForm.valid" [translate]="'home.modal_login_button'"></button>
+                    <button hidden #hDismissLoginModal data-dismiss="modal"></button>
+                </div>
+
+                <div class="text-right mr-4">
+                    <p class="login-font-small grey-text">
+                        <span class="fa fa-spinner fa-pulse ml-4 {{loginSpinnerColor}}" style="font-size:24px; float: left;"></span><span [translate]="'home.modal_link_if_not_registered'"></span>
+                        <a class="blue-text " id="pop_LoginModal" data-toggle="modal" data-dismiss="modal" href="#registrationModal" [translate]="'home.modal_link_register'">
+                        </a>
+                    </p>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</div>
+<!--/LOGIN modal -->
+<!--Register modal -->
+<div class="modal fade" id="registrationModal" tabindex="-1" role="dialog" aria-labelledby="registerModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header stylish-color-dark">
+                <h5 class="modal-title text-light" id="registrationModalTitle" [translate]="'home.modal_title_register'"></h5>
+                <button type="button" class="close text-light bg-danger " data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+            </div>
+            <form [formGroup]="registerForm" (ngSubmit)="createNewUser(registerForm.value)">
+                <div class="card-body pb-0 mx-1">
+
+                    <div class="md-form input-group mb-3">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text md-addon" id="inputGroupMaterial-sizing-default" [translate]="'home.modal_reg_name'"></span>
+                        </div>
+                        <input type="text" name="registerUsername" id="registerUserNameId" class="form-control" aria-label="Sizing example input" aria-describedby="inputGroupMaterial-sizing-default" formControlName="registerName" style="text-transform: capitalize;">
+                    </div>
+
+                    <div class="md-form input-group mb-3">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text md-addon {{indicateEmailDontMatch}}" id="inputGroupMaterial-sizing-default" [translate]="'home.modal_reg_email'"></span>
+                        </div>
+                        <input type="text" id="registerEmailId" class="form-control" aria-describedby="inputGroupMaterial-sizing-default" name="registerUseremail" formControlName="registerEmail">
+                    </div>
+
+                    <div class="md-form input-group mb-3">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text md-addon {{indicateEmailDontMatch}}" id="inputGroupMaterial-sizing-default" [translate]="'home.modal_reg_confirm_email'"></span>
+                        </div>
+                        <input type="text" id="registerReEmailId" class="form-control" aria-describedby="inputGroupMaterial-sizing-default" name="registerReUserEmail" formControlName="registerReemail">
+                    </div>
+
+
+                    <div class="md-form input-group mb-3">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text md-addon {{indicatePasswordDontMatch}}" id="inputGroupMaterial-sizing-default" [translate]="'home.modal_reg_pass'"></span>
+                        </div>
+                        <input type="password" id="registerPasswordId" class="form-control" aria-describedby="inputGroupMaterial-sizing-default" name="registerPasswordn" formControlName="registerPassword">
+                    </div>
+
+                    <div class="md-form input-group mb-3">
+                        <div class="input-group-prepend">
+                            <span class="input-group-text md-addon {{indicatePasswordDontMatch}}" id="inputGroupMaterial-sizing-default" [translate]="'home.modal_reg_confirm_pass'"></span>
+                        </div>
+                        <input type="password" id="registerRePasswordId" class="form-control" aria-describedby="inputGroupMaterial-sizing-default" name="registerRePassword" formControlName="registerRePassword">
+                    </div>
+
+
+                </div>
+                <div class="modal-footer card-body mx-1">
+                    <button class="btn btn-danger btn-block btn-rounded" type="submit" value="Submit Form" [disabled]="!registerForm.valid" [translate]="'home.modal_reg_register_button'"></button>
+                    <br>
+                </div>
+                <div class="text-right mr-4">
+                    <p class="login-font-small grey-text">
+                        <span class="fa fa-spinner fa-pulse ml-4 {{registerSpinnerColor}} " style="font-size:24px; float: left;"></span><span [translate]="'home.modal_reg_if_registered'"></span>
+                        <a class="blue-text " id="pop_LoginModal" data-toggle="modal" data-dismiss="modal" href="#loginModal" data-style="contract" [translate]="'home.modal_login_button'"></a>
+                        <button hidden #hDismissRegisterModal data-dismiss="modal"></button>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<!--/Register modal -->
+<!--info modal-->
+<div class="modal fade" id="infoModal" tabindex="-1" role="dialog" aria-labelledby="infoModal" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+            <div class="modal-header stylish-color-dark">
+                <h5 class="modal-title text-light" id="loginModalTitle" [translate]="'home.modal_reg_info_title'"></h5>
+                <button type="button" class="close text-light bg-danger " data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+            </div>
+            <div class="alert {{alertColor}} mx-5 my-5" role="alert">
+                <strong [translate]="'home.modal_info_title'"></strong>
+                <p> {{ infoModalMessage | translate }}
+                </p>
+            </div>
+            <div class="modal-footer card-body mx-1 ">
+                <button class="btn btn-danger btn-rounded btn-lg btn-block" data-dismiss="modal" (click)="infoModalClosed()">
+          OK </button>
+                <button hidden #hShowInfoModal data-toggle="modal" href="#infoModal"></button>
+            </div>
+        </div>
+    </div>
+</div>
+<!--/info modal-->
+<!-- Footer -->
+<footer class="page-footer unique-color-dark text-center text-md-left">
+    <div style="background-color: #57bcff;">
+        <div class="container">
+            <!-- Grid row-->
+            <div class="row py-4 d-flex align-items-center">
+                <!-- Grid column -->
+                <div class="col-md-6 col-lg-12 text-center text-md-left mb-4 mb-md-0">
+                    <h6 class="mb-0" [translate]="'home.footer_info_get_connected_nav'" style="color: black;"></h6>
+                </div>
+            </div>
+            <!-- Grid row-->
+        </div>
+    </div>
+    <!--Footer Links-->
+    <div class="container">
+        <div class="row">
+            <hr class="hidden-md-up">
+            <!--Second column-->
+            <div class="col-md-2">
+                <h6 class="text-uppercase font-weight-bold pt-2 mb-0" [translate]="'home.footer_links_entertainments_nav'"></h6>
+                <hr class="deep-purple accent-2 mb-2 d-inline-block pt-0 mt-0  mx-auto" style="width: 60px;">
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="m-1">
+                            <a href="https://finfinnetribune.com/">FT<img class="mx-1" src="assets/img/finfinnetube.PNG" height="20px"
+                  width="100px" alt="finfinnetube"></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="m-1">
+                            <a href="https://www.siitube.com/index.html">Siitube<img class="mx-1" src="assets/img/siitube.png"
+                  height="20px" width="40px" alt="Siitube"></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="m-1">
+                            <a href="https://www.oromostudies.org/">OSA<img class="mx-1" src="assets/img/osa.png" height="20px"
+                  width="40px" alt="osa"></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="m-1">
+                            <a href="https://www.oromomn.org/news-1">WHOM<img class="mx-1" src="assets/img/whom.PNG" height="20px"
+                  width="20px" alt="whom"></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="m-1">
+                            <a href="https://www.youtube.com/channel/UCriMjuMrhDlxSzieh5NnLYQ">Bilal Media<img class="mx-1"
+                  src="assets/img/bilalm.jpg" height="20px" width="20px" alt="bilalmedia"></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <!--/.Second column-->
+            <hr class="hidden-md-up">
+            <!--Third column-->
+            <div class=" col-md-2 offset-md-1">
+                <h6 class="text-uppercase font-weight-bold pt-2 mb-0" [translate]="'home.footer_links_news_title'"></h6>
+                <hr class="deep-purple accent-2 mb-2 pt-0 mt-0 d-inline-block mx-auto" style="width: 60px;">
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="m-1">
+                            <a class="text.primary" href="https://oromiamedia.com/">omn<img class="mx-1" src="assets/img/omn.png"
+                  height="20px" width="40px" alt="omn"></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="m-1">
+                            <a href="https://www.youtube.com/channel/UCVtQTpqt5qQLw4FcnDK5kYw">OBS<img class="mx-1"
+                  src="assets/img/obs.jpg" height="20px" width="25px" alt="obs"></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="m-1">
+                            <a href="https://www.dw.com/am/%E1%8B%AD%E1%8B%98%E1%89%B5/s-11646">Douchewelle<img class="mx-1"
+                  src="assets/img/dw.PNG" height="20px" width="30px" alt="dw"></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="m-1">
+                            <a href="https://www.voaafaanoromoo.com/">VOA<img class="mx-1" src="assets/img/voa.png" height="16px"
+                  width="60px" alt=""></a>
+                        </div>
+                        <div class="m-1">
+                            <a href="https://www.startsiden.no/">startsiden<img class="mx-1" src="assets/img/ss.PNG" height="16px"
+                  width="20px" alt="startsiden"></a>
+                        </div>
+                        <div class="m-1">
+                            <a href="https://www.adressa.no/">Adressa<img class="mx-1" src="assets/img/adressa.PNG" height="16px"
+                  width="20px" alt="startsiden"></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <!--/.Third column-->
+            <hr class="hidden-md-up">
+        </div>
+    </div>
+    <!--/.Footer Links-->
+    <hr>
+    <!--Social buttons-->
+    <div class="text-center mb-3">
+        <strong [translate]="'home.footer_ihoo_norway'"></strong>
+    </div>
+    <!--/.Social buttons-->
+
+    <!--Copyright-->
+    <div class="footer-copyright text-center py-3">
+        <div class="container-fluid">
+            2019 WHOT:
+            <a href="https://www.facebook.com/gebi.beshir">
+        Powered by Angular. Designed and developed by Gebi Beshir:
+        <a href="mailto:gebi9@hotmail.com"><em style="color: cornflowerblue;">gebi9@hotmail.com</em></a>
+            </a>
+        </div>
+    </div>
+    <!--/.Copyright-->
+</footer>
+<!--/.Footer-->
+<footer class="page-footer font-small unique-color-dark">

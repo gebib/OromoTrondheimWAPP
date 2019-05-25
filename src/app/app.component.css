@@ -1,0 +1,17 @@
+.logoImageDiv {
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    /* /////////////////// */
+    /* border: 1px solid red; */
+    resize: both;
+    /* background: linear-gradient(0.35turn, rgb(23, 0, 151), white, rgb(23, 0, 151)); */
+    background-image: url(../assets/img/trondheim.jpg);
+    background-position: cover;
+    /* background-position-y: -200px; */
+}
+
+.logoImg {
+    /* border: 2px solid green; */
+    transform: translateX(-50%);
+}
