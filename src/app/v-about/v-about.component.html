@@ -1,0 +1,35 @@
+<!--Main Layout-->
+<div class="container">
+    <div class="innerContent px-1">
+        <div>
+            <div class=" px-5 row">
+                <div class="headerImage px-0">
+                    <hr>
+                    <div class="imageDivAboutUs image-wrapper" style="width: 100%; height: 600px; background-color: rgb(82, 82, 82);">
+                        <ngx-gallery [options]="galleryOptions" [images]="galleryImages"></ngx-gallery>
+                    </div>
+                    <hr>
+                    <h1 class="display-3">WHOT</h1>
+                    <p [translate]="'about.info_p1'"></p>
+                    <p [translate]="'about.info_p2'"></p>
+                </div>
+                <!-- Example row of columns  -->
+            </div>
+            <div class="nederst row mx-0 px-2  round">
+                <div class="col-md-6">
+                    <h2 class="text-center" [translate]="'about.contact_us_title'"></h2>
+                    <hr>
+                    <p [translate]="'about.contact_us_text'"></p>
+                    <p><a href="mailto:yaada@whot.no"><strong
+                        style="color: blue; font-weight: 500;">yaada@whot.no</strong></a></p>
+                </div>
+                <div class="col-md-6">
+                    <h2 class=" text-center" [translate]="'about.activity_title'"></h2>
+                    <hr>
+                    <p [translate]="'about.activity_text'"></p>
+                </div>
+                <hr>
+            </div>
+        </div>
+    </div>
+    <!--Main Layout-->

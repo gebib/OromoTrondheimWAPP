@@ -1,0 +1,59 @@
+ @media (max-width: 767px) {
+   .imageGbDiv {
+     display: none;
+   }
+ }
+ .date-sticker {
+   float: right;
+   color: rgb(161, 149, 177);
+   font-size: 14px;
+ }
+ .readMore{
+   float: right;
+   font-size: 14px;
+ }
+
+ .article-footer-text {
+   font-size: 14px;
+   color: rgb(161, 149, 177);
+   font-weight: bold;
+ }
+ .article-footer-text-by{
+  color: rgb(194, 190, 190);
+  font-size: 14px;
+  font-weight: bold;
+ }
+ .card:hover{
+   background-color: rgb(237, 255, 213);
+   cursor: pointer;
+ }
+
+ .imageGbDiv{
+   border: 1px solid#dfdfdf;
+   padding: 3px;
+
+ }
+ .media{
+  padding: 50px;
+  margin: 2px;
+ }
+ .removeArticleButton{
+  float: right;
+ }
+ .removeArticleButton{
+  font-size: 25px; 
+  color: rgb(255, 255, 255);
+  background-color: black;
+ }
+ .removeArticleButton :hover{
+  background-color: red;
+  border-radius: 4px;
+ }
+/*////////ellipsis////////////*/
+.single-post-content-wrapper{
+  height: 95px;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

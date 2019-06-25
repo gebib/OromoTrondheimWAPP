@@ -1,0 +1,13 @@
+h1, h3{
+    color: aliceblue;
+    position: relative;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.innerContainer{
+    height: 50vh;
+    text-align: center; 
+    background-color: blue;
+    opacity: 0.5;
+}

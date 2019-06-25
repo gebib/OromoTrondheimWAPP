@@ -1,0 +1,38 @@
+<div class="container">
+  <div class="innerContent pt-3 pb-3">
+    <!--////-->
+    <div class="card my-3 mx-2" *ngFor="let dataes of listOfNgxGalleries; let i = index">
+      <div class="row mx-0 px-3 py-3" (click)="viewArticle(i,-1,$event)">
+        <div class="imageGbDiv" *ngIf="hasImage[i]" [style.width.%]="articleImageWidth">
+          <div class="" style="width: 100%; background-color: rgb(243, 243, 243);" [style.height.px]="imageDivHeight">
+            <ngx-gallery class="imgs" (click)="viewArticle(i,-2,$event)" [options]="galleryOptions"
+              [images]="listOfNgxGalleries[i]"></ngx-gallery>
+          </div>
+        </div>
+        <div class="media-body m-2 ">
+          <div *ngIf="showNewsDeleteButtons && isFromToday[i]" (click)="viewArticle(i,-3,$event)" id="1"
+            class="removeArticleButton rounded">
+            <i class="fa fa-trash px-3 py-2"></i>
+          </div>
+          <h5 class="text-info font-weight-bold mt-1 ml-3 text-capitalize  ">{{aTitle[i]}}
+            <p class=" date-sticker mt-1 mr-3">{{aDate[i]}}</p>
+          </h5>
+          <!-- [innerHtml]="aContent[i] | slice:0:textTrailOffAt" -->
+          <!-- <p class=" d-flex  my-1 mx-3" [innerHtml]="aContent[i] | slice:0:textTrailOffAt"></p> -->
+          <hr>
+          <div class="single-post-content-wrapper mx-2" [innerHtml]="aContent[i]">
+          </div>
+          <div class=" mx-3 mb-0  ">
+            <span class="article-footer-text-by" [translate]="'card.posted_by'"></span> <span
+              class="article-footer-text">{{aAuthor[i]}}</span>
+            <span class="ml-5 mr-1" style="color: rgb(51, 181, 229);" [translate]="'card.comments_nr'"></span>
+            <span class="badge badge-info ml-1">{{ammountComments[i]}}</span>
+            <div class="readMore mt-1 mr-3">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
