@@ -1,0 +1,25 @@
+.article-footer-text {
+    font-size: 14px;
+    color: rgb(161, 149, 177);
+    font-weight: bold;
+  }
+  .article-footer-text-by{
+   color: rgb(194, 190, 190);
+   font-size: 14px;
+   font-weight: bold;
+  }
+
+  .imageGbDiv{
+    border: 2px solid#888888;
+  }
+  .media{
+   padding-right: 50px;
+   padding-left: 50px;
+  }
+
+  .date-sticker {
+    float: right;
+    color: #8794ad;
+    font-size: 14px;
+  }
+ 

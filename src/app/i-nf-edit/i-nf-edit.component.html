@@ -1,0 +1,49 @@
+<!--Main Layout-->
+
+<div class="container">
+  <div class="innerContent">
+    <div class="edit_article_text p-1 bg-text-white">
+      <form #myForm="ngForm" [formGroup]="articlePostForm" (ngSubmit)="postArticle(articlePostForm.value)">
+        <div class="card-body pb-0 mx-1">
+          <div class="input-group input-group-sm mb-3">
+            <div class="input-group-prepend">
+              <!-- <span class="input-group-text " id="basic-addon1">Title</span> side title off! // ngx-editor is used! -->
+            </div>
+            <input type="text" id="articlePostTitleId" class="form-control rounded-left" formControlName="postTitle"
+              placeholder="Article title...">
+          </div>
+          <div class="input-group mb-3 mx-0">
+            <!-- NICE WAY TO FLOAT IN CENTER!-->
+            <app-ngx-editor class="ngxEditoor bg-white" [config]="editorConfig" formControlName="postText"></app-ngx-editor>
+          </div>
+        </div>
+
+        <div class="mx-4">
+          <div *ngIf="uploadSet" class="progress mx-1">
+            <div class="progress-bar progress-bar-info progress-bar-striped" role="progressbar" attr.aria-valuenow="{{progress.percentage}}"
+              aria-valuemin="0" aria-valuemax="100" [ngStyle]="{width:progress.percentage+'%'}">{{progress.percentage}}%</div>
+          </div>
+
+          <div class="bg-dark rounded row mx-1">
+            <div class="ngForImageDiv m-2 rounded border border-danger" (click)="deleteImage(i)" *ngFor="let previewImages of listOfSrcUrls; let i = index ">
+              <img src="{{listOfSrcUrls[i]}}" class="imageFrames rounded">
+              <div class="overlay fa fa-times"></div>
+            </div>
+
+          </div>
+        </div>
+        <div class="modal-footer card-body mx-1 ">
+
+          <input #fileRef id="file-upload" type="file" (change)="selectedArticleFiles($event)" accept=".png,.jpg,.gif,.jpeg"
+            multiple />
+          <button class="btn btn-secondary btn-rounded" #articlePhotoButton (click)="fileRef.click()" type="button">Photo</button>
+
+          <button class="btn btn-primary btn-block btn-rounded" #articleUploadButton type="submit" [disabled]="!articlePostForm.valid" value="Submit Form">Post
+            Article</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<ngx-image-gallery [images]="images" [conf]="conf"></ngx-image-gallery>

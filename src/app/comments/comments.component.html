@@ -1,0 +1,111 @@
+<!---//////////////////////////////////////-->
+
+<!-- MDB bootstrap collaps with event that works !!!!
+    <button class="btn btn-primary waves-light" type="button" (click)="test.toggle()" mdbWavesEffect>Toggle collapse</button>
+      <div mdbCollapse [isCollapsed]="true" #test="bs-collapse">
+        <p>//////collapsable div//////</p>
+      </div>
+      -->
+<!--info modal-->
+  <!-- <div class=" container-modal modal fade" id="infoModal" tabindex="-1" role="dialog" aria-labelledby="infoModal"
+  aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered" role="document">
+    <div class="modal-content">
+      <div class="modal-header stylish-color-dark">
+        <h5 class="modal-title text-light" id="loginModalTitle" [translate]="'home.modal_reg_info_title'"></h5>
+        <button type="button" class="close text-light bg-danger " data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="alert {{alertColor}} mx-5 my-5" role="alert">
+        <strong [translate]="'home.modal_info_title'"></strong>
+        <p> {{ infoModalMessage | translate }}
+        </p>
+      </div>
+      <div class="modal-footer card-body mx-1 ">
+        <button class="btn btn-danger btn-rounded btn-lg btn-block" data-dismiss="modal">
+          OK </button>
+        <button hidden #cmShowInfoModal data-toggle="modal" href="#infoModal"></button>
+      </div>
+    </div>
+  </div>
+</div> -->
+<!--/info modal-->
+
+
+<!-- Contenedor Principal -->
+<div class="row" style="background-color: rgb(246, 246, 246);">
+  <div class="comments-container" id="allCollapsWrapper">
+    <h1 [translate]="'comment.comments'"></h1>
+    <!-- <button type="button" class="btn btn-primary px-3 py-1" (click)="test()">Test</button> -->
+    <ul id="comments-list" class="comments-list">
+      <li>
+        <!---comment tipe: comment-main-level : comments-list reply-list ------------////comment main level///--------->
+        <ul [ngClass]="allCommentLists[i].isAreply ? 'comments-list reply-list' : 'comment-main-level'"
+          *ngFor="let dataes of allCommentLists; let i = index">
+          <li>
+            <!-- Avatar -->
+            <div class="comment-avatar"><img src="assets/img/userAvatar.jpg" alt=""></div>
+            <!-- Contenedor del Comentario -->
+            <div class="comment-box">
+              <div class="comment-head">
+                <h6 [ngClass]="allCommentLists[i].isAdmin ? 'comment-name by-admin' : 'comment-name by-user'">
+                  {{allCommentLists[i].commenterName}}
+                </h6>
+                <h6 class="at">{{allCommentLists[i].at}} </h6>
+                <h6 class="commentTimeStamp">{{commentsTimeStamp[i]}}</h6>
+                <i class="thumb-hover fa fa-thumbs-up mr-2" style="font-size: 20px;" (click)="registerLikes(i)"></i>
+                <i class="badge px-2 py-1">{{likesListPerComment[i].length}}</i>
+                <i class="fa fa-reply mr-2" (click)="replyKeyClicked(i)" style="color:#ff3853;" data-toggle="collapse"
+                  [attr.data-target]="'#slideCollapse' + i"></i>
+              </div>
+              <div class="comment-content rounded-0">{{allCommentLists[i].commentText}}</div>
+              <div class="collapse" [attr.id]="'slideCollapse' + i" data-parent="#allCollapsWrapper">
+                <form #myForm="ngForm" [formGroup]="replyPostForm" (ngSubmit)="postComment(replyPostForm.value, i)">
+                  <div class="card card-body">
+                    <textarea placeholder="..." formControlName="commentText" class="form-control px-2 rounded-0"
+                      rows="3" maxlength="500"></textarea>
+                    <div class="card-header">
+                      <button type="submit" [disabled]="!replyPostForm.valid"
+                        class="btn btn-success px-4 py-2 mx-2 my-1" data-toggle="collapse"
+                        [attr.data-target]="'#slideCollapse' + i" [translate]="'comment.reply_button'"></button>
+                      <button type="button" class="btn btn-danger px-4 mx-2 py-2 my-1" data-toggle="collapse"
+                        [attr.data-target]="'#slideCollapse' + i" (click)="cancelComment()"
+                        [translate]="'comment.cancel_button'"></button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </li>
+        </ul>
+        <!---------------------------------------dynamic comment end ------------------------------------------------------>
+      </li>
+
+      <!--//////////////////end comment main level/////////////-->
+      <div class="comment-main-level">
+        <!-- Avatar -->
+        <div class="comment-avatar"><img src="assets/img/userAvatar.jpg" alt=""></div>
+        <!-- Contenedor del Comentario -->
+        <div class="comment-box">
+          <div class="comment-head">
+            <h6 class="comment-name"><a [translate]="'comment.add_new_comment'"></a></h6>
+          </div>
+          <div class="comment-content rounded-0 p-0">
+            <form #myForm="ngForm" [formGroup]="commentPostForm" (ngSubmit)="postComment(commentPostForm.value, 0)">
+              <div class="card card-body">
+                <textarea placeholder="..." formControlName="commentText" class="form-control px-2 rounded-0" rows="3"
+                  maxlength="500"></textarea>
+                <div class="card-header">
+                  <button type="submit" [disabled]="!commentPostForm.valid"
+                    class="btn btn-success px-4 py-2 mx-2 my-1">Post</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      <!--//////////////////end comment main level/////////////-->
+    </ul>
+  </div>
+</div>

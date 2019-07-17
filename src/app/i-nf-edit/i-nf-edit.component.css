@@ -1,0 +1,55 @@
+input[type="file"] {
+    display: none;
+}
+.custom-file-upload {
+    border: 1px solid rgb(0, 0, 0);
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 5px;
+    background-color: rgb(180, 238, 175);
+}
+.custom-file-upload:hover { 
+    background-color: rgb(121, 248, 109);
+}
+
+ 
+
+
+
+.overlay {
+    background: rgb(0, 0, 0);
+    background: rgba(0, 0, 0, 0.5); /* Black see-through */
+    color: #f1f1f1; 
+    width: 100%;
+    transition: .2s ease;
+    opacity:1;
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+    text-align: center;
+    position: absolute; 
+    bottom: 0;
+    padding: 5px;
+  }
+
+  .ngForImageDiv{
+      width: 100px;
+      height: 125px;
+      background-color: rgb(95, 95, 95);
+      position: relative;
+  }
+
+  .ngForImageDiv :hover{
+    background: rgb(0, 0, 0);
+    background: rgba(255, 0, 0, 0.5); /* Black see-through */
+  }
+
+  .imageFrames{
+      max-height: 100px;
+      max-width: 100%;
+  }
+.ngxEditoor{
+    width: 1055px;
+}
+
+  
+
