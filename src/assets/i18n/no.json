@@ -1,0 +1,61 @@
+{
+    "home": {
+        "nav_home": "Hjem",
+        "nav_about": "Om oss",
+        "nav_add_news": "Legg til nyhet",
+        "nav_login": "Logg inn",
+        "nav_log_out": "Logg ut",
+
+        "modal_title_login": "WHOT Logg inn",
+        "modal_login_user_name": "E-mail",
+        "modal_login_pass": "Passord",
+        "modal_link_if_not_registered": "Hvis du ikke er registrert: ",
+        "modal_link_register": "Registrer",
+        "modal_login_failure": "Feil oppstod! vennligst prøv igjen",
+        "modal_login_button": "Logg inn",
+
+        "modal_info_title": "Info!",
+        "modal_message_login_failure": "Det oppstod en feil! vennligst prøv igjen.",
+
+        "info_please_sign_in": "Vennligst logg inn!",
+        "info_youve_already_liked": "Du har allerede likt denne kommentaren!",
+
+        "modal_title_register": "WHOT Registrering",
+        "modal_reg_name": "Navn",
+        "modal_reg_email": "E-mail",
+        "modal_reg_confirm_email": "Gjenta E-mail",
+        "modal_reg_pass": "Passord",
+        "modal_reg_confirm_pass": "Gjenta password",
+        "modal_reg_register_button": "Registrer",
+        "modal_reg_if_registered": "Hvis du allerede er registrert: ",
+        "modal_reg_info_title": "WHOT info!",
+        "modal_reg_success": "Du er nå registrert i WHOT! Takk for at du registrerte deg hos oss. Vi ønsker deg velkommen til gruppen. Du er velkommen til å logge på for å kommentere, eller diskutere med andre brukere i kommentarseksjonene.",
+        "modal_reg_email_match_error": "E-mail er forskjellige! vennligst gjenta E-mail.",
+        "modal_reg_pass_match_error": "Passord er forskjellige! vennligst gjenta passord.",
+
+        "footer_info_get_connected_nav": "Besøk oss på denne siden for oppdateringer og nye informasjoner om aktiviteter og mer!",
+        "footer_links_entertainments_nav": "UNDERHOLDNING",
+        "footer_link_music": "Musikk",
+        "footer_links_news_title": "NHETER",
+        "footer_ihoo_norway": "Oromo forening i Trondheim"
+    },
+    "about": {
+        "info_p1": "Etablert den 4. oktober 2016, Waldaa Hawaasa Oromo Trondheim (WHOT) er en ikke-politisk og ideell humanitær organisasjon som forplikter å legge til rette for integrering av sine medlemmer i det bredere samfunnet i Trondheim og omegn. Før innføringen av reform i det etiopiske regimet har vår organisasjon vært ganske mye opptatt av å forkaste menneskerettighetsbrudd i Oromia / Etiopia. Hittil har Hawaasa Oromo Trondheim engasjert seg i samfunnsutvikling og vekst, samtidig opprettholdt den rike kulturarven hos Oromo-nasjonen.",
+        "info_p2": "Aktivitetter knyttet til WHOT og lokalsamfunn i Trondheim og omegn og samt i Norge poster vi her på vår hjemmeside. Vi anbefaler derfor våre medlemmer og andre interesserte personer å følge oss opp her. Vi ønsker også å minne brukerne om at registrering er nødvendig i tilfelle samspill med oss eller andre brukere i form av kommentarer, diskusjon eller spørsmål om nyheter / hendelser som du kan finne nyttige og konstruktive i samsvar med universell lov om uttrykk.",
+        "contact_us_title": "Kontakt oss",
+        "contact_us_text": "Dette er hovedsiden og portal til organisasjonen for kommunikasjon og mer. Ettersom vi ønsker å komme i kontakt med medlemmene av organisasjonen, eller andre medlemmer fra lignende organisasjoner, eller folk fra hele verden, oppfordrer vi deg til å skrive oss et brev ved å bruke vår e-post som du kan finne nederst her.",
+        "activity_title": "Activities",
+        "activity_text": "Våre aktiviteter inkluderer samlinger for å diskutere ulike samfunns problemer, organisasjonens interne problemer rundt resolusjoner, samt andre sosiale aktiviteter som undervisning, læring, lek for barna, og feiringer av flere forskjellige typer hellige dager."
+    },
+    "comment": {
+        "comments": "Kommentarer",
+        "add_new_comment": "Legg til ny kommentar",
+        "post_button": "Post",
+        "reply_button": "Svar",
+        "cancel_button": "Avbryt"
+    },
+    "card": {
+        "posted_by": "Postet Av: ",
+        "comments_nr": "Kommentarer:"
+    }
+}

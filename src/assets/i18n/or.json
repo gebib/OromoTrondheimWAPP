@@ -1,0 +1,61 @@
+{
+    "home": {
+        "nav_home": "Fuula duraa",
+        "nav_about": "Waa'ee keenna",
+        "nav_add_news": "Maxxansuu",
+        "nav_login": "Seeni",
+        "nav_log_out": "Bayi",
+
+        "modal_title_login": "WHOT Seensisaa",
+        "modal_login_user_name": "E-mail",
+        "modal_login_pass": "Passwordi",
+        "modal_link_if_not_registered": "Yoo galmooftanii hin jirre: ",
+        "modal_link_register": "Galmaayaa",
+        "modal_login_failure": "Hin taane! mee irra deebi'aa yaalaa",
+        "modal_login_button": "Ol Seenaa",
+
+        "modal_info_title": "Ibsa!",
+        "modal_message_login_failure": "Seenuu hin dandeenne! mee amma irra deebi'aa yaalaa.",
+
+        "info_please_sign_in": "Hirmaachuuf, dura seenuu isin barbaachisa!",
+        "info_youve_already_liked": "Komentii kana like gootaniirtu!",
+
+        "modal_title_register": "WHOT Galmeessaa",
+        "modal_reg_name": "Maqaa keessan",
+        "modal_reg_email": "E-mail",
+        "modal_reg_confirm_email": "Ammas E-mail",
+        "modal_reg_pass": "Passwordi",
+        "modal_reg_confirm_pass": "Ammas passwordi",
+        "modal_reg_register_button": "Galmeessi",
+        "modal_reg_if_registered": "Yoo galmee keessa jiraattan: ",
+        "modal_reg_info_title": "WHOT info!",
+        "modal_reg_success": "WHOT keessatti galmooftaniirtu! Galatoomaa, guyyaa gaarii isinii hawwina, irra deddeebitanii akka nu hubattan isinitti dhaamanna. Amma eega galmooftan, ol seentaniillee yaada keessan kommentii godhuu, ykn miseensota keenna wajjiin mariachuu ni dandeettu. Glatoomaa.",
+        "modal_reg_email_match_error": "E-mailin wol hin fakkaatu! mee haqaa ka'aatii E-mail irra deebi'aa",
+        "modal_reg_pass_match_error": "Passordin wol hin fakkaatu! mee haqaa ka'aatii Passord irra deebi'aa.",
+
+        "footer_info_get_connected_nav": "Deddeebi'aa nu laalaa, waan haarawa ta'e kan hawwaasaa keennaa hunda asirratti barreesinaa.!",
+        "footer_links_entertainments_nav": "BASHANNANA",
+        "footer_link_music": "Muuziqaa",
+        "footer_links_news_title": "ODUU",
+        "footer_ihoo_norway": "Waldaa hawaasa oromoo Trondheim (WHOT)"
+    },
+    "about": {
+        "info_p1": "Waldaan Hawaasa Oromoo Trondheim ykn (WHOT) kan gurmaaye onkololeessa 4 bara 216 keessa yoo ta'u, gurmee hawaasa Oromoo adunyaa keessaa isa tokko. Hujiin WHOT, llee akkuma hujillee addaa addaa kan hawaasa keenna ilaallatan irrati hundaayuufi mari'achuu dha. Akkanumas rakkina jiru kan soshalaa keessatti nu muudatu furuu irrattis ni hundaaya. Kunniinis waan akka namoota keenna kan magaalaa kana keessatti argaman haala adda addaatiin gargaara. Akkasumas haala biyya keessa jiruttiis ilaalchisee, waan hawaasni tokko irraa eeggamu irratti hirmaatudhaan, tajaajila ykn furmaata kenna.",
+        "info_p2": "Kanuma ilaalchisee wantoota akka wolgayiitiifi, ykn hiriiraa akka yeroo darbe godhamee fi k.k.f yoo dhiyaataniifi, waan ta'ee dabares akkaataa kamiin akka ta'eefi beessisa addaa addaa haaluma kanaan websayitii keenna kana irratti maxxansina. Kanaafaauu akka deddeebitanii websaytima keenna kanaan nufaanaa buutani isin affeerra. Wantoota nuti maxxansinu kanniin irrattis irratti mariachuu ykn, ammoo yaada kennuullee ni dandeetu. Kana godhuufis dura galmaayuu waan barbaachisuuf achumaanis akka nuu galmooftan isin affeerra.",
+        "contact_us_title": "Nu qunnamuuf",
+        "contact_us_text": "Websaytiin kuni websaaytii keenna kan hawaasni itti fayyadamnudha, qaama biraa warra taataniifi ykn Oromoon adunyaa, nu qunnamuudhaaf yoo barbaaddan ta'e, e-meelii hawaasaan armaan gaditti muldhatu kana fayyadamtanii dhaamsa nuuf qabdan nuu dabarsuu ni dandeettu.",
+        "activity_title": "Aktiviti",
+        "activity_text": "Hawaasni wontoota godhuufi irratti hirmaatu keessaa, kunniinis waanuma akka wolgayii goonee, rakkinna jiru tokko tokko, keennas ta'ee ykn, ka biyya keessa irratti mariachuufi furuu, Ijoollee keenna waan addaa addaa, adaafi qubee barsii, fi Ammas guyyoota ayyaanaa kan biyya keennaatiifi kan biyya keessa jirruullee irratti hirmaatuufi kabajuu, fi kan kana fafakkaatan irratti hirmaanna."
+    },
+    "comment": {
+        "comments": "Yaada ykn gaafiilee",
+        "add_new_comment": "Yaada kennaa ykn gaafii gaafadhaa",
+        "post_button": "Post",
+        "reply_button": "Deebisaafi",
+        "cancel_button": "Dhiisaa"
+    },
+    "card": {
+        "posted_by": "Barreessaa: ",
+        "comments_nr": "Yaadota ykn gaafii:"
+    }
+}

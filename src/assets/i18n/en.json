@@ -1,0 +1,61 @@
+{
+    "home": {
+        "nav_home": "Home",
+        "nav_about": "About",
+        "nav_add_news": "Add News",
+        "nav_login": "Log in",
+        "nav_log_out": "Log Out",
+
+        "modal_title_login": "WHOT Log in",
+        "modal_login_user_name": "E-mail",
+        "modal_login_pass": "Password",
+        "modal_link_if_not_registered": "If you are not registered: ",
+        "modal_link_register": "Register",
+        "modal_login_failure": "Login failed! please try again",
+        "modal_login_button": "Log in",
+
+        "modal_info_title": "Info!",
+        "modal_message_login_failure": "Login failed! please try again.",
+
+        "info_please_sign_in": "Please sign in!",
+        "info_youve_already_liked": "You've already liked this comment!",
+
+        "modal_title_register": "WHOT Registration",
+        "modal_reg_name": "Name",
+        "modal_reg_email": "E-mail",
+        "modal_reg_confirm_email": "Confirm E-mail",
+        "modal_reg_pass": "Password",
+        "modal_reg_confirm_pass": "Confirm password",
+        "modal_reg_register_button": "Register",
+        "modal_reg_if_registered": "If you're alredy registered: ",
+        "modal_reg_info_title": "WHOT info!",
+        "modal_reg_success": "You have successfully registered in WHOT! Thank you for registering with us. We welcome you to the group. Feel free to sign in for commenting, or discus with other users in the comment sections.",
+        "modal_reg_email_match_error": "E-mail dont match! please confirm your E-mail.",
+        "modal_reg_pass_match_error": "Password dont match! please confirm your password.",
+
+        "footer_info_get_connected_nav": "Get connected with us by visiting this page for updates and informations!",
+        "footer_links_entertainments_nav": "ENTERTAINMENTS",
+        "footer_link_music": "Musics",
+        "footer_links_news_title": "NEWS",
+        "footer_ihoo_norway": "Oromo association in Trondheim"
+    },
+    "about": {
+        "info_p1": "Established on the 4th October of 2016, Waldaa Hawaasa Oromo Trondheim (WHOT) is a non - political and non-profit humanitarian organization committed to facilitating integration of its members in to the wider community. Prior to the introduction of reform in the Ethiopian regime our organization has been pretty much occupied in advocating against human rights violations in Oromia / Ethiopia. To date Hawaasa Oromo Trondheim is engaged in community development and growth, whilst maintaining the rich cultural heritage of the Oromo nation.",
+        "info_p2": "Events pertaining to communities in Trondheim and it's vicinity as well as in Norway is posted here on our website. We therefore advise our members and other interested individuals to follow us up here. We would also like to remind the users that registration is required in case of interaction with the community or other users in the form of commenting, discussion or asking questions on news/events that you might find useful and constructive in accordance with the universal law of expression.",
+        "contact_us_title": "Contact us",
+        "contact_us_text": "This is our main website for the organisation, as we would like to get in touch with our members of the organization, or other members from similar organizations, or people from around the world, we encourage you to write us a letter using our email that you can find bellow this information page.",
+        "activity_title": "Activities",
+        "activity_text": "Our activities include gatherings for discussion of various social issues, organization's internal issues around resolutions, as well as other social activities such as teaching, learning, playing for the kids, and also celebrations of several different types of holly days."
+    },
+    "comment": {
+        "comments": "Comments",
+        "add_new_comment": "Add new comment",
+        "post_button": "Post",
+        "reply_button": "Reply",
+        "cancel_button": "Cancel"
+    },
+    "card": {
+        "posted_by": "Posted By: ",
+        "comments_nr": "Comments:"
+    }
+}
