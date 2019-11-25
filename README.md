@@ -1,6 +1,6 @@
 # Oromo Trondheim (WHOT)
 
-Freelance web app (Angular + Firebase) from 05/2019 – 11/2019.
+Freelance web app (Angular + Firebase) from 05/2019 - 11/2019.
 
 Generated with Angular CLI 1.7.4.
 
